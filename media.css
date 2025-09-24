@@ -1,0 +1,24 @@
+@media only screen and (min-width:200px) and (max-width:767px) {
+    header div i {
+        font-size: 22px;
+
+    }
+
+    header img {
+        height: 48px;
+    }
+
+    .bottomHeader p {
+        font-size: 12px;
+    }
+
+    .dropdown:hover .dropdown-menu {
+        display: block;
+        margin-top: 0;
+    }
+
+    .twelthSection {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}
